@@ -1,0 +1,36 @@
+# Node & deps
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env & secrets
+.env
+.env.*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Builds & caches
+dist/
+build/
+coverage/
+.nyc_output/
+.cache/
+
+# Logs & pid
+logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Sequelize artifacts
+src/database/config/config.json
+sequelize.log
+
+
